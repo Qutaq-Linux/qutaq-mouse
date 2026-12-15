@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=Mouse and Touchpad
+Name[ru]=Мышь и тачпад
+Name[uk]=Миша й тачпад
+GenericName=Mouse Settings
+GenericName[ru]=Настройки мыши
+GenericName[uk]=Налаштування миші
+Comment=Configure mouse and touchpad settings
+Comment[ru]=Настройка мыши и тачпада
+Comment[uk]=Налаштування миші й тачпада
+Exec=qutaq-mouse
+TryExec=qutaq-mouse
+Icon=preferences-desktop-mouse
+Terminal=false
+StartupNotify=true
+Categories=Settings;HardwareSettings;

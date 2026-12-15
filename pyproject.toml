@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qutaq-mouse"
+version = "0.1.0"
+description = "Mouse and touchpad settings for Qutaq Desktop and LabWC"
+requires-python = ">=3.10"
+dependencies = ["PyQt6>=6.4"]
+
+[project.scripts]
+qutaq-mouse = "mouse:main"
+
+[project.urls]
+Homepage = "https://github.com/Qutaq-Linux/qutaq-mouse"
+Repository = "https://github.com/Qutaq-Linux/qutaq-mouse"
+
+[tool.setuptools]
+py-modules = ["mouse"]
+
+[tool.setuptools.data-files]
+"share/applications" = ["qutaq-mouse.desktop"]
+"share/qutaq-mouse/translations" = ["translations/*.qm"]
